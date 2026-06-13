@@ -18,9 +18,9 @@ I ship **GDPR-compliant AI systems** — from RAG knowledge platforms to multi-a
 `Python` · `PyTorch` · `Node/TS` · `RAG/LLM` · `Mistral/Ollama` · `pgvector` · `FastAPI` · `Vercel` · `MATLAB`
 
 ### 📌 Selected work
-- **sean-os-blueprint** — multi-agent orchestration for a one-person company *(publishing soon)*
-- **gdpr-rag-starter** — data-never-leaves-EU RAG template *(publishing soon)*
-- **code-only-video-pipeline** — brand video from code *(publishing soon)*
+- **[sean-os-blueprint](https://github.com/bi7012xiao/sean-os-blueprint)** — multi-agent orchestration for a one-person company
+- **[gdpr-rag-starter](https://github.com/bi7012xiao/gdpr-rag-starter)** — data-never-leaves-EU RAG template
+- **[code-only-video-pipeline](https://github.com/bi7012xiao/code-only-video-pipeline)** — brand video from code
 
 ### 📫 Reach me
 [LinkedIn](https://www.linkedin.com/in/xiao-bi-bb6419148/) · ✉️ bixiao1023.tum@gmail.com
